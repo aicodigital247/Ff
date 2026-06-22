@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire Booyah Battle Arena",
+  "description": "Secure tournament platform for Free Fire with automated brackets, secure wallet transactions, and full, exportable PHP backend codebase using prepared statements to prevent SQL injections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
